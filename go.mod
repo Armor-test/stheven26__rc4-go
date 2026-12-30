@@ -1,6 +1,6 @@
 module hashing-file
 
-go 1.19
+go 1.22
 
 require (
 	github.com/emersion/go-bcrypt v0.0.0-20170822072041-6e724a1baa63
@@ -12,7 +12,7 @@ require (
 )
 
 require (
-	github.com/andybalholm/brotli v1.0.4 // indirect
+	github.com/andybalholm/brotli v1.2.7 // indirect
 	github.com/go-sql-driver/mysql v1.7.0 // indirect
 	github.com/jinzhu/inflection v1.0.0 // indirect
 	github.com/jinzhu/now v1.1.5 // indirect
